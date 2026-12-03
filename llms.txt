@@ -1,0 +1,18 @@
+# Quantum Gyroscope Backaction
+
+> Two antiparallel spin-half inputs encode an ordered bit relative to a separate spin-j gyroscope. At matched weak contrast, joint angular-momentum-conserving readout uses quartic gyroscope infidelity, while streaming with classical records uses quadratic infidelity.
+
+- [Repository overview](README.md)
+- [Scientific reading route](science/README.md)
+- [Models, timing and loss function](science/model.md)
+- [Exact joint optimum and weak-bias coefficient](science/joint-frontier.md)
+- [Classical-record streaming bound and scalar-memory comparison](science/streaming.md)
+- [Invariant instrument and control costs](science/implementation.md)
+- [Exact return with spinful ancillas](science/exact-return.md)
+- [Primary literature and attribution](references/RELATED_WORK.md)
+- [Educational source and project bridge](learning/README.md)
+- [Background and narrative milestones](learning/MILESTONES.md)
+- [Worked example](learning/WORKED_EXAMPLE.md)
+- [Verification instructions and finite cases](verification/README.md)
+
+The quantitative disturbance is unconditional infidelity of the same physical reference. Contrast is twice correct-guess probability minus one. Both inputs consume two spins. Keep the scalar ancillary assumption explicit for the quantitative laws and distinguish angular momentum from the Hilbert-space dimension of a scalar pointer.

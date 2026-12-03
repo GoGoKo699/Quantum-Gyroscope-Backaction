@@ -22,7 +22,7 @@ The angular-momentum-carrying systems at each operation are precisely $R$ and it
 The apparatus reports one of two labels in every run. For an intermediate or final record $y$, let $p_+(y)$ and $p_-(y)$ be its conditional laws. The best binary guess chooses the more likely hypothesis for each $y$. The contrast is
 
 ```math
-\delta=2P_{\rm correct}-1=\operatorname{TV}(p_+,p_-).
+\delta=2P_{\rm correct}-1=\mathrm{TV}(p_+,p_-).
 ```
 
 Let $\rho'_+$ and $\rho'_-$ be the final reference density matrices, averaged over the instrument's entire classical record. The cost is
