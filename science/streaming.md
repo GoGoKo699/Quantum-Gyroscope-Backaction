@@ -25,12 +25,12 @@ $$
 |-\rangle=d|r_0,\downarrow\rangle-c|r_1,\uparrow\rangle.
 $$
 
-The state $`|r_0,\uparrow\rangle`$ is entirely in the plus sector. By angular-momentum conservation an instrument with a spin-zero pointer acts by scalar Kraus amplitudes on each sector. For record value $`y`$, let $`k_y^+`$ and $`k_y^-`$ be vectors of these amplitudes over any unresolved Kraus indices. Completeness means $`\sum_y\|k_y^\pm\|^2=1`$. A classical random seed can be included in $`y`$. The sums also apply to continuous records by using integrals with respect to a common outcome measure.
+The state $`|r_0,\uparrow\rangle`$ is entirely in the plus sector. By angular-momentum conservation an instrument with a spin-zero pointer acts by scalar Kraus amplitudes on each sector. For record value $`y`$, let $`k_y^+`$ and $`k_y^-`$ be vectors of these amplitudes over any unresolved Kraus indices. Completeness means $`\sum_y\Vert k_y^\pm\Vert ^2=1`$. A classical random seed can be included in $`y`$. The sums also apply to continuous records by using integrals with respect to a common outcome measure.
 
-For an up spin arriving at the top reference the first-record distribution is $`p_y=\|k_y^+\|^2`$. For a down spin it is $`c^2p_y+d^2r_y`$ with $`r_y=\|k_y^-\|^2`$. Once that down spin is discarded, the reference on each branch is a mixture of $`|r_0\rangle`$ and $`|r_1\rangle`$. Its unnormalized flip probability is
+For an up spin arriving at the top reference the first-record distribution is $`p_y=\Vert k_y^+\Vert ^2`$. For a down spin it is $`c^2p_y+d^2r_y`$ with $`r_y=\Vert k_y^-\Vert ^2`$. Once that down spin is discarded, the reference on each branch is a mixture of $`|r_0\rangle`$ and $`|r_1\rangle`$. Its unnormalized flip probability is
 
 $$
-\ell_y=c^2d^2\|k_y^+-k_y^-\|^2.
+\ell_y=c^2d^2\Vert k_y^+-k_y^-\Vert ^2.
 $$
 
 The same expression governs restoration from $`|r_1\rangle`$ by an up spin using the given instrument. The flip and restoration probabilities are equal because the two off-diagonal amplitudes between $`|r_0,\downarrow\rangle`$ and $`|r_1,\uparrow\rangle`$ are both $`cd(k_y^+-k_y^-)`$. Restoration averaged over the second record is thus at most $`4c^2d^2`$.
@@ -40,7 +40,7 @@ The variation distance between the first-record distributions for up and down sa
 $$
 \mathrm{TV}(p,c^2p+d^2r)
 =\frac{d^2}{2}\sum_y |p_y-r_y|
-\le d^2\left(\sum_y\|k_y^+-k_y^-\|^2\right)^{1/2}.
+\le d^2\left(\sum_y\Vert k_y^+-k_y^-\Vert ^2\right)^{1/2}.
 $$
 
 The inequality follows by bounding each difference of squared norms by the difference norm times the sum of the norms and applying Cauchy–Schwarz with the completeness constraints.
@@ -104,12 +104,12 @@ Suppose the first signal spin still leaves after its interaction, but the appara
 To see the converse for $`j\ge1`$, purify all scalar processing and defer the pointer measurement. Unobserved scalar registers may also be retained for the converse. In each angular-momentum sector the first operation sends its scalar input to a unit vector, denoted $`v_+`$ or $`v_-`$. The up-first state has reference and pointer $`|r_0\rangle v_+`$. The down-first state, after tracing the signal spin, has unnormalized branches $`|r_0\rangle a`$ and $`|r_1\rangle b`$ with
 
 $$
-a=c^2v_++d^2v_-,\qquad b=cd(v_+-v_-),\qquad L_1=\|b\|^2.
+a=c^2v_++d^2v_-,\qquad b=cd(v_+-v_-),\qquad L_1=\Vert b\Vert ^2.
 $$
 
-The second invariant dilation restricts to pointer isometries $`W_+`$ and $`W_-`$ in the two sectors. The restoration amplitude on pointer input $`b`$ is $`cd(W_+-W_-)b`$, so the same disturbance lower bound holds with $`L_2=c^2d^2\|(W_+-W_-)v_+\|^2`$.
+The second invariant dilation restricts to pointer isometries $`W_+`$ and $`W_-`$ in the two sectors. The restoration amplitude on pointer input $`b`$ is $`cd(W_+-W_-)b`$, so the same disturbance lower bound holds with $`L_2=c^2d^2\Vert (W_+-W_-)v_+\Vert ^2`$.
 
-To bound the contrast, compare the two final scalar states with the one obtained from an up spin at the second step on input $`|r_0\rangle v_+`$. For down-first, trace-distance contraction through the second step bounds the change by $`(d/c)\sqrt{L_1}+L_1/2`$. Indeed, $`\|a-v_+\|=(d/c)\sqrt{L_1}`$, $`\|a\|\le1`$, and the discarded branch has weight $`L_1`$. For up-first, the final scalar state for a down spin is a mixture with weights $`c^2,d^2`$ of the pure pointer states $`W_+v_+`$ and $`W_-v_+`$. Its distance to the comparison state is at most $`d^2\|(W_+-W_-)v_+\|=(d/c)\sqrt{L_2}`$. Thus the same quadratic lower bound for $`j\ge1`$ also holds for coherent scalar memory. One-spin readout still gives the upper bound.
+To bound the contrast, compare the two final scalar states with the one obtained from an up spin at the second step on input $`|r_0\rangle v_+`$. For down-first, trace-distance contraction through the second step bounds the change by $`(d/c)\sqrt{L_1}+L_1/2`$. Indeed, $`\Vert a-v_+\Vert =(d/c)\sqrt{L_1}`$, $`\Vert a\Vert \le1`$, and the discarded branch has weight $`L_1`$. For up-first, the final scalar state for a down spin is a mixture with weights $`c^2,d^2`$ of the pure pointer states $`W_+v_+`$ and $`W_-v_+`$. Its distance to the comparison state is at most $`d^2\Vert (W_+-W_-)v_+\Vert =(d/c)\sqrt{L_2}`$. Thus the same quadratic lower bound for $`j\ge1`$ also holds for coherent scalar memory. One-spin readout still gives the upper bound.
 
 For the spin-half exception, a single spin-zero qubit suffices. Choose $`v_+=|0\rangle`$, $`v_-=\cos\theta|0\rangle+\sin\theta|1\rangle`$ and choose $`W_+=I`$, $`W_-=Z`$. Up-first leaves the scalar pointer in $`|0\rangle`$ and returns the reference exactly. Down-first leaves the final pointer with diagonal entries $`(1+\cos^2\theta)/2`$ and $`\sin^2\theta/2`$ and off-diagonal entry $`\sin\theta(1+\cos\theta)/4`$. Its flipped-reference component has probability $`(1-\cos\theta)^2/4`$. The optimal binary measurement of the pointer attains
 

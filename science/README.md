@@ -1,6 +1,6 @@
 # Gyroscope readout and disturbance
 
-An angular-momentum-conserving apparatus can read spin order relative to a finite reference. The information comes from interference between the two copies of the total-spin-$j$ representation. A joint instrument can preserve the amplitudes that determine the leading reference flip while retaining a nonzero readout contrast. In a streaming measurement, discarding the first spin turns its flip into a mixture. The second spin can repair some of that loss, subject to its angular-momentum coupling.
+An angular-momentum-conserving apparatus can read spin order relative to a finite reference. The information comes from interference between the two copies of the total-spin-$`j`$ representation. A joint instrument can preserve the amplitudes that determine the leading reference flip while retaining a nonzero readout contrast. In a streaming measurement, discarding the first spin turns its flip into a mixture. The second spin can repair some of that loss, subject to its angular-momentum coupling.
 
 1. [Model](model.md) defines the input, both schedules, the guessing bias and the retained-reference cost.
 2. [Exact joint frontier](joint-frontier.md) derives the one-variable optimum, constructs the attaining instrument and expands its weak-bias limit.
